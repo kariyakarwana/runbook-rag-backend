@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+.env
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+/backend/data/cache/
+
+# Local dependency cache
+.uv-cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated embeddings
+/data/cache/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated evaluation reports
+/data/evaluation/reports/

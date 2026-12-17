@@ -1,0 +1,76 @@
+[
+  {
+    "id": "q01",
+    "query": "What should I check when an access token stops working?",
+    "evidence": [
+      {
+        "source": "authentication.md",
+        "text": "Check whether the access token has expired."
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "query": "Who must authorize reverting a production release?",
+    "evidence": [
+      {
+        "source": "incidents.md",
+        "text": "The incident owner must approve a production rollback."
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "query": "How frequently should we communicate during a major outage?",
+    "evidence": [
+      {
+        "source": "incidents.md",
+        "text": "publish an internal status update every 15 minutes."
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "query": "Which checks must pass before deployment begins?",
+    "evidence": [
+      {
+        "source": "deployment.md",
+        "text": "linting, unit tests, and the container build"
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "query": "What should I check when an account receives HTTP 403?",
+    "evidence": [
+      {
+        "source": "authentication.md",
+        "text": "Check the account role and the permission required by the endpoint."
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "query": "Who approves a production rollback and what database compatibility check is required?",
+    "evidence": [
+      {
+        "source": "incidents.md",
+        "text": "The incident owner must approve a production rollback."
+      },
+      {
+        "source": "deployment.md",
+        "text": "The deployment owner must check migration compatibility first."
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "query": "How do penguins navigate Antarctica?",
+    "evidence": []
+  },
+  {
+    "id": "q08",
+    "query": "What is the monthly salary of the deployment owner?",
+    "evidence": []
+  }
+]
